@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @HarryLit
+- 👋 Hi, I’m @HarryLit, My Chinese Name is 梁剑
 - 👀 I’m interested in watching movies and TV shows, and coding
 - 🌱 [Done] I’m currently learning React, Nodejs
 - 🌱 [Done] Learning Java and Spring Boot
